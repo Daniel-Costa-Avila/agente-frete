@@ -1,0 +1,2 @@
+[console_scripts]
+freight-audit = freight_audit.main:main

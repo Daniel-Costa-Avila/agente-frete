@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "freight-audit"
+version = "0.2.0"
+description = "Automacao de simulacao de frete em multiplas plataformas"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "playwright>=1.49.0",
+  "pandas>=2.2.0",
+  "openpyxl>=3.1.5",
+  "fastapi>=0.115.0",
+  "uvicorn>=0.34.0",
+  "python-multipart>=0.0.20"
+]
+
+[project.scripts]
+freight-audit = "freight_audit.main:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

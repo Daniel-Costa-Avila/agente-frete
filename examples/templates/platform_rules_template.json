@@ -1,0 +1,30 @@
+{
+  "mercado_livre": {
+    "domains": [
+      "mercadolivre.com.br"
+    ],
+    "login_url": "https://www.mercadolivre.com/jms/mlb/lgz/login",
+    "login_email": "input[type='email']",
+    "login_password": "input[type='password']",
+    "login_submit": "button[type='submit']",
+    "post_login_wait_for": "header",
+    "price": "[data-testid='price-part']",
+    "zip_input": "input[name*='zip'], input[name*='cep']",
+    "zip_submit": "button:has-text('Calcular')",
+    "shipping_text": "body"
+  },
+  "amazon": {
+    "domains": [
+      "amazon.com.br"
+    ],
+    "login_url": "https://www.amazon.com.br/ap/signin",
+    "login_email": "#ap_email",
+    "login_password": "#ap_password",
+    "login_submit": "#signInSubmit",
+    "post_login_wait_for": "#nav-logo",
+    "price": "#corePrice_feature_div",
+    "zip_input": "input[name='glowDoneButton']",
+    "zip_submit": "#GLUXZipUpdate",
+    "shipping_text": "#mir-layout-DELIVERY_BLOCK-slot-PRIMARY_DELIVERY_MESSAGE_LARGE"
+  }
+}
